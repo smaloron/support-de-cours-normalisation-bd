@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE instance-profile
+        SYSTEM "https://resources.jetbrains.com/writerside/1.0/product-profile.dtd">
+
+<instance-profile id="ndbdd"
+                 name="Normalisation de bases de données"
+                 start-page="Default-topic.md">
+
+    <toc-element topic="Default-topic.md"/>
+    <toc-element topic="module-01.md"/>
+    <toc-element topic="module-03.md"/>
+    <toc-element topic="module-04.md"/>
+    <toc-element topic="module-05.md"/>
+    <toc-element topic="module-06.md"/>
+</instance-profile>
